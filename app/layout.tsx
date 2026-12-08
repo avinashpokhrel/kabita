@@ -6,8 +6,8 @@ export const metadata: Metadata = {
   description:
     "Meet Kabita: her little corner of the internet, full of pink, nature, and Minecraft worlds.",
   icons: {
-    icon: "/alex.png",
-    apple: "/alex.png",
+    icon: "/alex.webp",
+    apple: "/alex.webp",
   },
 };
 

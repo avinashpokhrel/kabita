@@ -39,7 +39,7 @@ export default function Page() {
       <header className="topbar">
         <a className="wordmark" href="#home" aria-label="Back to top">
           <Image
-            src="/alex.png"
+            src="/alex.webp"
             alt=""
             width={28}
             height={28}
@@ -186,7 +186,7 @@ export default function Page() {
       <footer className="footer">
         <a href="#home" className="wordmark">
           <Image
-            src="/alex.png"
+            src="/alex.webp"
             alt=""
             width={28}
             height={28}
